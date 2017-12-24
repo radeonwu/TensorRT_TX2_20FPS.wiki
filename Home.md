@@ -1,7 +1,11 @@
 Welcome to the TensorRT_TX2_20FPS wiki!
 
 # To test FasterRCNN, using video file as input
-1. in Jetson TX2 onboard sample code, sampleFasterRCNN, the example code uses some local ppm file as input, and do inference via FasterRCNN algo in batch mode; 
+
+# Result
+ 
+1. Background
+In Jetson TX2 onboard sample code, sampleFasterRCNN, the example code uses some local ppm file as input, and do inference via FasterRCNN algo in batch mode; 
 
 while we intend to feed video file as input, therefore some pre-processing has to be done for this purpose; NVDIDIA recommends gstreamer 1.0 for all the pre- and post- image processing as pipeline.
 
