@@ -1,10 +1,10 @@
 Welcome to the TensorRT_TX2_20FPS wiki!
 
 # NVIDIA JETSON TX2 Specs
-CPU: 4-core ARM Cortex-A57 + 2-core Denver 2
-GPU: 256-core NVIDIA Pascal
-Memory Bandwidth: 59.7 GB/s
-GPU Throughput: >1 TFLOP/sec for single-precition(FP16)
+CPU: 4-core ARM Cortex-A57 + 2-core Denver 2    
+GPU: 256-core NVIDIA Pascal    
+Memory Bandwidth: 59.7 GB/s  
+GPU Throughput: >1 TFLOP/sec for single-precition(FP16)  
 
 # Result
 FasterRCNN has been tested on TX2, using video file as input; the result is around 10 fps, which is below the expectation of 20 fps. (by Dec 23, 2017)
